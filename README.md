@@ -30,3 +30,23 @@ Copy [`templates/NOTES_TEMPLATE.md`](templates/NOTES_TEMPLATE.md) into the probl
 | Easy       | 0      |
 | Medium     | 0      |
 | Hard       | 0      |
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+<!---LeetCode Topics End-->
