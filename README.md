@@ -6,11 +6,13 @@ Solutions are pushed here automatically by the [LeetHub-3.0](https://github.com/
 
 ## Layout
 
+Each problem gets its own folder, named with the problem number and title:
+
 ```
-0001-two-sum/
-├── README.md      # problem statement (added by LeetHub)
-├── two-sum.py     # my accepted solution (added by LeetHub)
-└── NOTES.md       # my approach, complexity and mistakes (written by me)
+2053-kth-distinct-string-in-an-array/
+├── 2053-kth-distinct-string-in-an-array.java   # my accepted solution (added by LeetHub)
+├── README.md                                    # problem statement (added by LeetHub)
+└── NOTES.md                                     # my approach, complexity and mistakes (written by me)
 ```
 
 ## Writing notes
@@ -25,11 +27,7 @@ Copy [`templates/NOTES_TEMPLATE.md`](templates/NOTES_TEMPLATE.md) into the probl
 
 ## Progress
 
-| Difficulty | Solved |
-|------------|--------|
-| Easy       | 0      |
-| Medium     | 0      |
-| Hard       | 0      |
+LeetHub keeps the topic list below up to date. For full stats, see my [LeetCode profile](https://leetcode.com/u/JaladiGowtham/).
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
