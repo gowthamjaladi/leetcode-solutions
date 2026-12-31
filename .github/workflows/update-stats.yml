@@ -1,0 +1,37 @@
+name: Update stats
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# LeetHub makes several commits per solve; only the last run should write.
+concurrency:
+  group: update-stats
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for LeetHub to finish its commits
+        run: sleep 30
+
+      - uses: actions/checkout@v5
+
+      - name: Count problems
+        run: python3 .github/scripts/update_stats.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then
+            echo "Stats unchanged"
+            exit 0
+          fi
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git commit -am "Update progress stats"
+          git push
