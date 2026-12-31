@@ -4,7 +4,12 @@ My daily LeetCode practice: every accepted solution.
 
 ## Progress
 
-LeetHub keeps the topic list below up to date. For full stats, see my [LeetCode profile](https://leetcode.com/u/JaladiGowtham/).
+<!---Stats Start-->
+<p align="center"><b>Problems Solved: 2</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Easy-2-5CB85C?style=for-the-badge" alt="Easy: 2"> <img src="https://img.shields.io/badge/Medium-0-F0AD4E?style=for-the-badge" alt="Medium: 0"> <img src="https://img.shields.io/badge/Hard-0-D9534F?style=for-the-badge" alt="Hard: 0"></p>
+<!---Stats End-->
+
+My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/)
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
