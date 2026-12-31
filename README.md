@@ -1,4 +1,4 @@
-# LeetCode Solutions
+# MY LeetCode Solutions
 
 My daily LeetCode practice: every accepted solution.
 
