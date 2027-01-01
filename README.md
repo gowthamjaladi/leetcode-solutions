@@ -16,10 +16,12 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -28,9 +30,22 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
