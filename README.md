@@ -17,6 +17,7 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -59,4 +60,5 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 <!---LeetCode Topics End-->
