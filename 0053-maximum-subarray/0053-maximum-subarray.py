@@ -4,7 +4,8 @@ class Solution:
         currentSum = 0
         for num in nums:
             currentSum = currentSum + num
-            maxValue = max(maxValue, currentSum)
+            if currentSum > maxValue:
+                maxValue = currentSum
             if currentSum < 0:
                 currentSum = 0
         return maxValue
