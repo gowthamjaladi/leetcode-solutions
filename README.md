@@ -17,11 +17,13 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -31,6 +33,7 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -44,8 +47,10 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
