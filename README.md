@@ -17,6 +17,7 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0031-next-permutation/) | Medium |
 | [0053-maximum-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -54,6 +55,7 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0018-4sum/) | Medium |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
@@ -78,5 +80,6 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0031-next-permutation/) | Medium |
 <!---LeetCode Topics End-->
