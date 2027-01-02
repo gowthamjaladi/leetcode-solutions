@@ -26,10 +26,12 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | ------- | ------- |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
