@@ -5,8 +5,8 @@ My daily LeetCode practice: every accepted solution.
 ## Progress
 
 <!---Stats Start-->
-<p align="center"><b>Problems Solved: 11</b></p>
-<p align="center"><img src="https://img.shields.io/badge/Easy-5-5CB85C?style=for-the-badge" alt="Easy: 5"> <img src="https://img.shields.io/badge/Medium-6-F0AD4E?style=for-the-badge" alt="Medium: 6"> <img src="https://img.shields.io/badge/Hard-0-D9534F?style=for-the-badge" alt="Hard: 0"></p>
+<p align="center"><b>Problems Solved: 12</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Easy-5-5CB85C?style=for-the-badge" alt="Easy: 5"> <img src="https://img.shields.io/badge/Medium-7-F0AD4E?style=for-the-badge" alt="Medium: 7"> <img src="https://img.shields.io/badge/Hard-0-D9534F?style=for-the-badge" alt="Hard: 0"></p>
 <!---Stats End-->
 
 My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/)
