@@ -1,12 +1,13 @@
 class Solution:
     def secondHighest(self, s: str) -> int:
-        result = []
+        highest = -1
+        second_highest = -1
         for ch in s:
-            if ch.isdigit() and ch not in result:
-                result.append(ch)
-        finalresult =sorted(result)
-        n = len(finalresult)
-        if n > 1:
-            return int(finalresult[-2])
-        else:
-            return -1
+            if ch.isdigit():
+                digit = int(ch)
+                if digit > highest:
+                    second_highest = highest
+                    highest = digit
+                elif digit > second_highest and digit < highest:
+                    second_highest = digit
+        return second_highest
