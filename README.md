@@ -16,6 +16,7 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0031-next-permutation](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0031-next-permutation/) | Medium |
 | [0053-maximum-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
@@ -71,4 +72,8 @@ My profile: [leetcode.com/u/JaladiGowtham](https://leetcode.com/u/JaladiGowtham/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0031-next-permutation](https://github.com/gowthamjaladi/leetcode-solutions/tree/main/0031-next-permutation/) | Medium |
 <!---LeetCode Topics End-->
